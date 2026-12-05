@@ -2,9 +2,20 @@ I maintain **native ARM64 Android ports** (static recompilations & decompilation
 
 [![Android 13](https://img.shields.io/badge/Android-ARM64-3DDC84?logo=android&logoColor=white)](https://github.com/dmillerzx/handheld-antigravity-toolkit)
 [![SoC](https://img.shields.io/badge/Snapdragon_865-Adreno_650-E02F44)](https://github.com/dmillerzx/handheld-antigravity-toolkit)
-[![Obtainium](https://img.shields.io/badge/Obtainium-Auto_Updates-6A5ACD)](https://github.com/dmillerzx/handheld-antigravity-toolkit/blob/main/configs/rp5_master_obtainium.json)
+[![Obtainium](https://img.shields.io/badge/Obtainium-Auto_Updates-6A5ACD)](https://github.com/dmillerzx/Obtainium-Emulation-Pack/releases/latest)
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-dmillerzx-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/dmillerzx)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-dmillerzx-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/dmillerzx)
+
+> [!NOTE]
+> **Verified Target:** Retroid Pocket 5 (Snapdragon 865 / Adreno 650 / Android 13). All APKs target `arm64-v8a` and are compatible with similar ARM64 Android 11–14 gaming handhelds (Odin 2, RP4 Pro, AyaNeo Pocket, etc.).
+
+---
+
+## RP5 3-Step Quick Start
+
+1. **Install [Obtainium](https://github.com/ImranR98/Obtainium/releases/latest)** (`app-arm64-v8a-release.apk`) on your handheld.
+2. **Import [`obtainium-emulation-pack-latest.json`](https://github.com/dmillerzx/Obtainium-Emulation-Pack/releases/latest)** to track all 33 emulators, frontends, and native Android ports automatically.
+3. **Provision & stage assets** using [handheld-antigravity-toolkit](https://github.com/dmillerzx/handheld-antigravity-toolkit) and your own legally dumped game files.
 
 ---
 
@@ -12,19 +23,20 @@ I maintain **native ARM64 Android ports** (static recompilations & decompilation
 
 All ports ship **source-only APKs** (bring your own legally obtained game files/ROMs) with physical controller support, 16:9 widescreen, and Obtainium-compatible GitHub Releases:
 
-| Game | Platform | Renderer | Highlights | Repository | Latest Release |
+| Game | Platform | Renderer | Highlights | Repository | Latest Release & Downloads |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **OutRun 2006: Coast 2 Coast** | PC / Arcade | SDL2 + Vulkan | 60 FPS, widescreen, touch controls, Xbox/PC assets | [dmillerzx/outrun2-decomp](https://github.com/dmillerzx/outrun2-decomp) | [![Release](https://img.shields.io/github/v/release/dmillerzx/outrun2-decomp?label=APK)](https://github.com/dmillerzx/outrun2-decomp/releases/latest) |
-| **Castlevania: Symphony of the Night Ultimate** | PlayStation (PS1) | OpenGL ES 3.0 | Ultimate v1.5, 16:9 room fills, QoL | [dmillerzx/SymphonyRecomp-Ultimate-Android](https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android) | [![Release](https://img.shields.io/github/v/release/dmillerzx/SymphonyRecomp-Ultimate-Android?label=APK)](https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android/releases/latest) |
-| **Diddy Kong Racing Recompiled (DKR-R)** | Nintendo 64 | RT64 Vulkan | 1080p 60 FPS, Track Lab, rollback netplay | [dmillerzx/DKR-R](https://github.com/dmillerzx/DKR-R) | [![Release](https://img.shields.io/github/v/release/dmillerzx/DKR-R?label=APK)](https://github.com/dmillerzx/DKR-R/releases/latest) |
-| **Banjo-Kazooie Recompiled** | Nintendo 64 | RT64 Vulkan + AdrenoTools | 16:9 widescreen, Turnip loader, dual-trigger crouch | [dmillerzx/BanjoRecomp-Android](https://github.com/dmillerzx/BanjoRecomp-Android) | [![Release](https://img.shields.io/github/v/release/dmillerzx/BanjoRecomp-Android?label=APK)](https://github.com/dmillerzx/BanjoRecomp-Android/releases/latest) |
+| **OutRun 2006: Coast 2 Coast** | PC / Arcade | SDL2 + Vulkan | 60 FPS, widescreen, touch controls, Xbox/PC assets | [dmillerzx/outrun2-decomp](https://github.com/dmillerzx/outrun2-decomp) | [![Release](https://img.shields.io/github/v/release/dmillerzx/outrun2-decomp?label=APK)](https://github.com/dmillerzx/outrun2-decomp/releases/latest) [![Downloads](https://img.shields.io/github/downloads/dmillerzx/outrun2-decomp/total?label=dl&color=blue)](https://github.com/dmillerzx/outrun2-decomp/releases) |
+| **Castlevania: Symphony of the Night Ultimate** | PlayStation (PS1) | OpenGL ES 3.0 | Ultimate v1.5, 16:9 room fills, QoL | [dmillerzx/SymphonyRecomp-Ultimate-Android](https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android) | [![Release](https://img.shields.io/github/v/release/dmillerzx/SymphonyRecomp-Ultimate-Android?label=APK)](https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android/releases/latest) [![Downloads](https://img.shields.io/github/downloads/dmillerzx/SymphonyRecomp-Ultimate-Android/total?label=dl&color=blue)](https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android/releases) |
+| **Diddy Kong Racing Recompiled (DKR-R)** | Nintendo 64 | RT64 Vulkan | 1080p 60 FPS, Track Lab, rollback netplay | [dmillerzx/DKR-R](https://github.com/dmillerzx/DKR-R) | [![Release](https://img.shields.io/github/v/release/dmillerzx/DKR-R?label=APK)](https://github.com/dmillerzx/DKR-R/releases/latest) [![Downloads](https://img.shields.io/github/downloads/dmillerzx/DKR-R/total?label=dl&color=blue)](https://github.com/dmillerzx/DKR-R/releases) |
+| **Banjo-Kazooie Recompiled** | Nintendo 64 | RT64 Vulkan + AdrenoTools | 16:9 widescreen, Turnip loader, dual-trigger crouch | [dmillerzx/BanjoRecomp-Android](https://github.com/dmillerzx/BanjoRecomp-Android) | [![Release](https://img.shields.io/github/v/release/dmillerzx/BanjoRecomp-Android?label=APK)](https://github.com/dmillerzx/BanjoRecomp-Android/releases/latest) [![Downloads](https://img.shields.io/github/downloads/dmillerzx/BanjoRecomp-Android/total?label=dl&color=blue)](https://github.com/dmillerzx/BanjoRecomp-Android/releases) |
 
 ---
 
-## Handheld Tooling & Automation
+## Handheld Tooling & Recompilers
 
 - **[handheld-antigravity-toolkit](https://github.com/dmillerzx/handheld-antigravity-toolkit)** — Zero-touch ADB provisioning, configuration snapshotting, save synchronization, emulator tuning, and a master [Obtainium manifest](https://github.com/dmillerzx/handheld-antigravity-toolkit/blob/main/configs/rp5_master_obtainium.json) for Retroid Pocket 5.
-- **[Obtainium-Emulation-Pack](https://github.com/dmillerzx/Obtainium-Emulation-Pack)** — Curated Obtainium emulation & native port import pack for automatic APK updates.
+- **[Obtainium-Emulation-Pack](https://github.com/dmillerzx/Obtainium-Emulation-Pack)** — Curated 33-app Obtainium emulation & native port import pack for automatic APK updates.
+- **[RecompOne](https://github.com/dmillerzx/RecompOne)** — PSX static recompiler and runtime powering PS1 native port work.
 
 ---
 
