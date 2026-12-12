@@ -5,6 +5,7 @@ I maintain **native ARM64 Android ports** (static recompilations & decompilation
 [![Obtainium](https://img.shields.io/badge/Obtainium-Auto_Updates-6A5ACD)](https://github.com/dmillerzx/Obtainium-Emulation-Pack/releases/latest)
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-dmillerzx-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/dmillerzx)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-dmillerzx-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/dmillerzx)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-dmillerzx-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/dmillerzx)
 
 > [!NOTE]
 > **Verified Target:** Retroid Pocket 5 (Snapdragon 865 / Adreno 650 / Android 13). All APKs target `arm64-v8a` and are compatible with similar ARM64 Android 11–14 gaming handhelds (Odin 2, RP4 Pro, AyaNeo Pocket, etc.).
@@ -52,3 +53,9 @@ All native ports build on the work of upstream decompilation, recompilation, and
 - **Where do I get game data?** All repositories and APKs are strictly **source-only** (bring your own legally dumped PC files or console ROMs/disc images).
 - **How do I stay updated?** Import [obtainium-emulation-pack-latest.json](https://github.com/dmillerzx/Obtainium-Emulation-Pack/releases/latest) into [Obtainium](https://github.com/ImranR98/Obtainium) for automatic APK update notifications straight from GitHub Releases.
 - **Found a bug or want to share device results?** Open a structured **Bug Report** in Issues or share compatibility feedback for other Snapdragon / Adreno handhelds in each repo's **Discussions** tab.
+
+---
+
+## Support
+
+If any of these ports or tools saved you some time, you can support the work via [GitHub Sponsors](https://github.com/sponsors/dmillerzx), [Ko-fi](https://ko-fi.com/dmillerzx), or [Buy Me a Coffee](https://buymeacoffee.com/dmillerzx). Everything here stays free and open source.
