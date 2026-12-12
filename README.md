@@ -30,6 +30,7 @@ All ports ship **source-only APKs** (bring your own legally obtained game files/
 | **Castlevania: Symphony of the Night Ultimate** | PlayStation (PS1) | OpenGL ES 3.0 | Ultimate v1.5, 16:9 room fills, QoL | [dmillerzx/SymphonyRecomp-Ultimate-Android](https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android) | [![Release](https://img.shields.io/github/v/release/dmillerzx/SymphonyRecomp-Ultimate-Android?label=APK)](https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android/releases/latest) [![Downloads](https://img.shields.io/github/downloads/dmillerzx/SymphonyRecomp-Ultimate-Android/total?label=dl&color=blue)](https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android/releases) |
 | **Diddy Kong Racing Recompiled (DKR-R)** | Nintendo 64 | RT64 Vulkan | 1080p 60 FPS, Track Lab, rollback netplay | [dmillerzx/DKR-R](https://github.com/dmillerzx/DKR-R) | [![Release](https://img.shields.io/github/v/release/dmillerzx/DKR-R?label=APK)](https://github.com/dmillerzx/DKR-R/releases/latest) [![Downloads](https://img.shields.io/github/downloads/dmillerzx/DKR-R/total?label=dl&color=blue)](https://github.com/dmillerzx/DKR-R/releases) |
 | **Banjo-Kazooie Recompiled** | Nintendo 64 | RT64 Vulkan + AdrenoTools | 16:9 widescreen, Turnip loader, dual-trigger crouch | [dmillerzx/BanjoRecomp-Android](https://github.com/dmillerzx/BanjoRecomp-Android) | [![Release](https://img.shields.io/github/v/release/dmillerzx/BanjoRecomp-Android?label=APK)](https://github.com/dmillerzx/BanjoRecomp-Android/releases/latest) [![Downloads](https://img.shields.io/github/downloads/dmillerzx/BanjoRecomp-Android/total?label=dl&color=blue)](https://github.com/dmillerzx/BanjoRecomp-Android/releases) |
+| **SSX 3** | Original Xbox | Vulkan / GLES | Native ARM64 recomp, on-screen & controller input, on-device saves | [dmillerzx/SSX3RecompAndroid](https://github.com/dmillerzx/SSX3RecompAndroid) | [![Release](https://img.shields.io/github/v/release/dmillerzx/SSX3RecompAndroid?label=APK)](https://github.com/dmillerzx/SSX3RecompAndroid/releases/latest) [![Downloads](https://img.shields.io/github/downloads/dmillerzx/SSX3RecompAndroid/total?label=dl&color=blue)](https://github.com/dmillerzx/SSX3RecompAndroid/releases) |
 
 ---
 
@@ -38,6 +39,7 @@ All ports ship **source-only APKs** (bring your own legally obtained game files/
 - **[handheld-antigravity-toolkit](https://github.com/dmillerzx/handheld-antigravity-toolkit)** — Zero-touch ADB provisioning, configuration snapshotting, save synchronization, emulator tuning, and a master [Obtainium manifest](https://github.com/dmillerzx/handheld-antigravity-toolkit/blob/main/configs/rp5_master_obtainium.json) for Retroid Pocket 5.
 - **[Obtainium-Emulation-Pack](https://github.com/dmillerzx/Obtainium-Emulation-Pack)** — Curated 33-app Obtainium emulation & native port import pack for automatic APK updates.
 - **[RecompOne](https://github.com/dmillerzx/RecompOne)** — PSX static recompiler and runtime powering PS1 native port work.
+- **[xboxrecomp](https://github.com/dmillerzx/xboxrecomp)** — Original Xbox static recompiler turning Xbox binaries into native executables.
 
 ---
 
