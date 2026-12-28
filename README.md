@@ -61,4 +61,4 @@ All native ports build on the work of upstream decompilation, recompilation, and
 
 ## Support
 
-If any of these ports or tools saved you some time, you can support the work via [GitHub Sponsors](https://github.com/sponsors/dmillerzx), [Ko-fi](https://ko-fi.com/dmillerzx), or [Buy Me a Coffee](https://buymeacoffee.com/dmillerzx). Everything here stays free and open source.
+Every port here stays free and open source. If one of them saved you some tinkering or brought a favorite game back to your handheld, you can toss a tip toward my AI dev usage and extra Mali/Snapdragon test hardware on [GitHub Sponsors](https://github.com/sponsors/dmillerzx), [Ko-fi](https://ko-fi.com/dmillerzx), or [Buy Me a Coffee](https://buymeacoffee.com/dmillerzx). Zero pressure—just playing them and filing bug reports with logs helps plenty.
