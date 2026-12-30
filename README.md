@@ -42,7 +42,7 @@ All ports ship **source-only APKs** (bring your own legally obtained game files/
 - **[Obtainium-Emulation-Pack](https://github.com/dmillerzx/Obtainium-Emulation-Pack)** — Curated 34-app Obtainium emulation & native port import pack for automatic APK updates.
 - **[RecompOne](https://github.com/dmillerzx/RecompOne)** — PSX static recompiler and runtime powering PS1 native port work.
 - **[xboxrecomp](https://github.com/dmillerzx/xboxrecomp)** — Original Xbox static recompiler turning Xbox binaries into native executables.
-- **[Wiicompiled](https://github.com/dmillerzx/Wiicompiled)** — Wii static recompiler translating Mario Kart Wii PowerPC code into native ARM64/desktop executables.
+- **[Wiicompiled](https://github.com/dmillerzx/Wiicompiled)** — Wii static recompiler translating Mario Kart Wii and **Deluxe X.5** (Pulsar/Kamek) PowerPC code into native ARM64/desktop executables.
 
 ---
 
