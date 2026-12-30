@@ -10,6 +10,17 @@ I maintain **native ARM64 Android ports** (static recompilations & decompilation
 > [!NOTE]
 > **Verified Target:** Retroid Pocket 5 (Snapdragon 865 / Adreno 650 / Android 13). All APKs target `arm64-v8a` and are compatible with similar ARM64 Android 11–14 gaming handhelds (Odin 2, RP4 Pro, AyaNeo Pocket, etc.).
 
+### Why These Forks?
+- **Hardware-Verified Handheld Builds:** Tuned for Vulkan & Adreno 650 stability on real Retroid Pocket 5 hardware, not just CI compile checks.
+- **Obtainium-Ready Releases:** Signed, source-only APKs with `.sha256` checksums and zero bundled game assets.
+- **Active QoL & Maintenance:** In-app HD texture pack downloads, Edit Controls & per-pad profiles, Turnip driver loaders, dual-screen maps, and save sync.
+
+| Hardware Class | Status |
+| :--- | :--- |
+| **Snapdragon 865 / Adreno 650** (Retroid Pocket 5) | **Primary target — verified 1080p 60 FPS** |
+| **Snapdragon 8 Gen 2 / Dimensity / RP4 Pro / Odin 2** | Compatible (`arm64-v8a`, Android 11–14) |
+| **Mali / PowerVR** (Exynos, Pixel Tensor, etc.) | Community-tested with active crash-report tracking |
+
 ---
 
 ## RP5 3-Step Quick Start
